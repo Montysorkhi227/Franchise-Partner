@@ -1,0 +1,225 @@
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: #888;
+  margin-bottom: 28px;
+}
+
+.phoneDisplay {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.editBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.fieldGroup {
+  margin-bottom: 20px;
+}
+
+.label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.labelRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.forgotLink {
+  font-size: 0.8rem;
+  color: #111;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.forgotLink:hover { text-decoration: underline; }
+
+/* Phone row */
+.phoneRow {
+  display: flex;
+  border: 1.5px solid #E5E0D9;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  transition: border-color 0.2s;
+}
+.phoneRow:focus-within { border-color: #111; }
+
+.countryCode {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 14px;
+  border-right: 1.5px solid #E5E0D8;
+  font-size: 0.875rem;
+  color: #333;
+  white-space: nowrap;
+  background: #f9f9f9;
+}
+
+.input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 14px 16px;
+  font-size: 0.9rem;
+  background: transparent;
+  color: #111;
+}
+
+.inputFull {
+  width: 100%;
+  border: 1.5px solid #E5E0D8;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 0.9rem;
+  outline: none;
+  background: #fff;
+  color: #111;
+  transition: border-color 0.2s;
+  font-family: inherit;
+}
+.inputFull:focus { border-color: #111; }
+
+/* Password row */
+.passRow {
+  display: flex;
+  border: 1.5px solid #E5E0D8;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  transition: border-color 0.2s;
+}
+.passRow:focus-within { border-color: #111; }
+
+.eyeBtn {
+  background: none;
+  border: none;
+  padding: 0 14px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* Buttons */
+.btnPrimary {
+  width: 100%;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 15px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background 0.2s, transform 0.1s;
+  font-family: inherit;
+}
+.btnPrimary:hover { background: #333; }
+.btnPrimary:active { transform: scale(0.99); }
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  color: #bbb;
+  font-size: 0.8rem;
+}
+.divider::before, .divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #E5E0D8;
+}
+
+.btnSecondary {
+  width: 100%;
+  background: #fff;
+  color: #333;
+  border: 1.5px solid #E5E0D8;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  transition: border-color 0.2s, background 0.2s;
+  font-family: inherit;
+}
+.btnSecondary:hover { border-color: #111; background: #f9f9f9; }
+
+.terms {
+  font-size: 0.75rem;
+  color: #aaa;
+  text-align: center;
+  line-height: 1.6;
+}
+.terms a { color: #555; text-decoration: underline; }
+
+/* OTP */
+.otpRow {
+  display: flex;
+  gap: 4px;
+}
+
+.otpBox {
+  flex: 1;
+  aspect-ratio: 0.5;
+  border: 0.5px solid #E5E0D8;
+  border-radius: 1px;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #111;
+  outline: none;
+  background: #fff;
+  transition: border-color 0.2s;
+  font-family: inherit;
+}
+.otpBox:focus { border-color: #111; }
+.otpFilled { border-color: #111; background: #f9f9f9; }
+
+.resendRow {
+  text-align: center;
+  margin-top: 20px;
+}
+.resendText { font-size: 0.8rem; color: #888; margin-bottom: 4px; }
+.resendTimer { font-size: 0.85rem; color: #555; }
+.resendLink {
+  background: none;
+  border: none;
+  color: #111;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  font-family: inherit;
+  font-size: 0.85rem;
+}
